@@ -39,3 +39,7 @@ Files
 
 About how this was built
 I used an AI assistant as a tutor for code and explanations. I ran every step, checked the outputs, corrected mistakes in the AI's claims, and wrote my own conclusions.
+
+Contact:
+
+Swarnava Bhattacharya Email: swarnavabhattacharya443@gmail.com Phone: +91-8420449287 LinkedIn: www.linkedin.com/in/swarnava-bhattacharya
