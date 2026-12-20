@@ -33,7 +33,7 @@ Limits
 26 years at one location cannot settle a climate question. The data is modelled, so it can differ from station readings.
 
 Files
-- `kolkata_weather_analysis.ipynb`: full analysis notebook
+- `KolkataWeatherProject.ipynb`: full analysis notebook
 - `Kolkata_Weather_Dashboard.xlsx`: Excel dashboard
 - `kolkata_charts.png`: summary charts
 
